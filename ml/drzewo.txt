@@ -1,0 +1,70 @@
+|--- zastosowanie_biuro <= 0.50
+|   |--- zastosowanie_gry <= 0.50
+|   |   |--- mobilnosc_stacjonarny <= 0.50
+|   |   |   |--- budzet <= 3488.00
+|   |   |   |   |--- class: tani laptop do przetwarzania
+|   |   |   |--- budzet >  3488.00
+|   |   |   |   |--- budzet <= 6794.00
+|   |   |   |   |   |--- class: przecietny laptop do przetwarzania
+|   |   |   |   |--- budzet >  6794.00
+|   |   |   |   |   |--- class: drogi laptop do przetwarzania
+|   |   |--- mobilnosc_stacjonarny >  0.50
+|   |   |   |--- budzet <= 3475.50
+|   |   |   |   |--- priorytet_wydajnosc <= 0.50
+|   |   |   |   |   |--- class: tani i cichy komputer stacjonarny do przetwarzania
+|   |   |   |   |--- priorytet_wydajnosc >  0.50
+|   |   |   |   |   |--- class: tani i wydajny komputer stacjonarny do przetwarzania
+|   |   |   |--- budzet >  3475.50
+|   |   |   |   |--- budzet <= 6829.00
+|   |   |   |   |   |--- priorytet_wydajnosc <= 0.50
+|   |   |   |   |   |   |--- class: przecietny i cichy komputer stacjonarny do przetwarzania
+|   |   |   |   |   |--- priorytet_wydajnosc >  0.50
+|   |   |   |   |   |   |--- class: przecietny i wydajny komputer stacjonarny do przetwarzania
+|   |   |   |   |--- budzet >  6829.00
+|   |   |   |   |   |--- priorytet_cisza <= 0.50
+|   |   |   |   |   |   |--- class: drogi i wydajny komputer stacjonarny do przetwarzania
+|   |   |   |   |   |--- priorytet_cisza >  0.50
+|   |   |   |   |   |   |--- class: drogi i cichy komputer stacjonarny do przetwarzania
+|   |--- zastosowanie_gry >  0.50
+|   |   |--- budzet <= 3480.50
+|   |   |   |--- mobilnosc_przenosny <= 0.50
+|   |   |   |   |--- priorytet_wydajnosc <= 0.50
+|   |   |   |   |   |--- class: tani i cichy komputer stacjonarny do gier
+|   |   |   |   |--- priorytet_wydajnosc >  0.50
+|   |   |   |   |   |--- class: tani i wydajny komputer stacjonarny do gier
+|   |   |   |--- mobilnosc_przenosny >  0.50
+|   |   |   |   |--- class: tani laptop do gier
+|   |   |--- budzet >  3480.50
+|   |   |   |--- mobilnosc_stacjonarny <= 0.50
+|   |   |   |   |--- budzet <= 6613.00
+|   |   |   |   |   |--- class: przecietny laptop do gier
+|   |   |   |   |--- budzet >  6613.00
+|   |   |   |   |   |--- class: drogi laptop do gier
+|   |   |   |--- mobilnosc_stacjonarny >  0.50
+|   |   |   |   |--- budzet <= 6548.00
+|   |   |   |   |   |--- priorytet_wydajnosc <= 0.50
+|   |   |   |   |   |   |--- class: przecietny i cichy komputer stacjonarny do gier
+|   |   |   |   |   |--- priorytet_wydajnosc >  0.50
+|   |   |   |   |   |   |--- class: przecietny i wydajny komputer stacjonarny do gier
+|   |   |   |   |--- budzet >  6548.00
+|   |   |   |   |   |--- priorytet_cisza <= 0.50
+|   |   |   |   |   |   |--- class: drogi i wydajny komputer stacjonarny do gier
+|   |   |   |   |   |--- priorytet_cisza >  0.50
+|   |   |   |   |   |   |--- class: drogi i cichy komputer stacjonarny do gier
+|--- zastosowanie_biuro >  0.50
+|   |--- budzet <= 3503.00
+|   |   |--- mobilnosc_przenosny <= 0.50
+|   |   |   |--- class: tani komputer stacjonarny do biura
+|   |   |--- mobilnosc_przenosny >  0.50
+|   |   |   |--- class: tani laptop do biura
+|   |--- budzet >  3503.00
+|   |   |--- budzet <= 6650.50
+|   |   |   |--- mobilnosc_stacjonarny <= 0.50
+|   |   |   |   |--- class: przecietny laptop do biura
+|   |   |   |--- mobilnosc_stacjonarny >  0.50
+|   |   |   |   |--- class: przecietny komputer stacjonarny do biura
+|   |   |--- budzet >  6650.50
+|   |   |   |--- mobilnosc_przenosny <= 0.50
+|   |   |   |   |--- class: drogi komputer stacjonarny do biura
+|   |   |   |--- mobilnosc_przenosny >  0.50
+|   |   |   |   |--- class: drogi laptop do biura
