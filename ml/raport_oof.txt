@@ -1,0 +1,33 @@
+Macro-F1: 0.994791
+Balanced accuracy: 0.994792
+
+                                                            precision    recall  f1-score   support
+
+                drogi i cichy komputer stacjonarny do gier   0.958333  0.958333  0.958333        24
+       drogi i cichy komputer stacjonarny do przetwarzania   1.000000  1.000000  1.000000        24
+              drogi i wydajny komputer stacjonarny do gier   1.000000  1.000000  1.000000        24
+     drogi i wydajny komputer stacjonarny do przetwarzania   1.000000  1.000000  1.000000        24
+                       drogi komputer stacjonarny do biura   1.000000  1.000000  1.000000        48
+                                     drogi laptop do biura   1.000000  1.000000  1.000000        48
+                                      drogi laptop do gier   1.000000  0.979167  0.989474        48
+                             drogi laptop do przetwarzania   1.000000  1.000000  1.000000        48
+           przecietny i cichy komputer stacjonarny do gier   0.958333  0.958333  0.958333        24
+  przecietny i cichy komputer stacjonarny do przetwarzania   1.000000  1.000000  1.000000        24
+         przecietny i wydajny komputer stacjonarny do gier   1.000000  1.000000  1.000000        24
+przecietny i wydajny komputer stacjonarny do przetwarzania   1.000000  1.000000  1.000000        24
+                  przecietny komputer stacjonarny do biura   1.000000  1.000000  1.000000        48
+                                przecietny laptop do biura   1.000000  0.979167  0.989474        48
+                                 przecietny laptop do gier   0.979592  1.000000  0.989691        48
+                        przecietny laptop do przetwarzania   1.000000  1.000000  1.000000        48
+                 tani i cichy komputer stacjonarny do gier   1.000000  1.000000  1.000000        24
+        tani i cichy komputer stacjonarny do przetwarzania   1.000000  1.000000  1.000000        24
+               tani i wydajny komputer stacjonarny do gier   1.000000  1.000000  1.000000        24
+      tani i wydajny komputer stacjonarny do przetwarzania   1.000000  1.000000  1.000000        24
+                        tani komputer stacjonarny do biura   1.000000  1.000000  1.000000        48
+                                      tani laptop do biura   0.979592  1.000000  0.989691        48
+                                       tani laptop do gier   1.000000  1.000000  1.000000        48
+                              tani laptop do przetwarzania   1.000000  1.000000  1.000000        48
+
+                                                  accuracy                       0.995370       864
+                                                 macro avg   0.994827  0.994792  0.994791       864
+                                              weighted avg   0.995418  0.995370  0.995370       864

@@ -1,0 +1,34 @@
+{
+  "parametry": {
+    "drzewo__max_depth": 6,
+    "drzewo__min_samples_leaf": 1
+  },
+  "metryka_wyboru": "f1_macro",
+  "wartosc_cv": 0.9948270110808812,
+  "klasy": [
+    "drogi i cichy komputer stacjonarny do gier",
+    "drogi i cichy komputer stacjonarny do przetwarzania",
+    "drogi i wydajny komputer stacjonarny do gier",
+    "drogi i wydajny komputer stacjonarny do przetwarzania",
+    "drogi komputer stacjonarny do biura",
+    "drogi laptop do biura",
+    "drogi laptop do gier",
+    "drogi laptop do przetwarzania",
+    "przecietny i cichy komputer stacjonarny do gier",
+    "przecietny i cichy komputer stacjonarny do przetwarzania",
+    "przecietny i wydajny komputer stacjonarny do gier",
+    "przecietny i wydajny komputer stacjonarny do przetwarzania",
+    "przecietny komputer stacjonarny do biura",
+    "przecietny laptop do biura",
+    "przecietny laptop do gier",
+    "przecietny laptop do przetwarzania",
+    "tani i cichy komputer stacjonarny do gier",
+    "tani i cichy komputer stacjonarny do przetwarzania",
+    "tani i wydajny komputer stacjonarny do gier",
+    "tani i wydajny komputer stacjonarny do przetwarzania",
+    "tani komputer stacjonarny do biura",
+    "tani laptop do biura",
+    "tani laptop do gier",
+    "tani laptop do przetwarzania"
+  ]
+}

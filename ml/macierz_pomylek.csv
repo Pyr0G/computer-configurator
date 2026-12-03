@@ -1,0 +1,25 @@
+prawda / predykcja,drogi i cichy komputer stacjonarny do gier,drogi i cichy komputer stacjonarny do przetwarzania,drogi i wydajny komputer stacjonarny do gier,drogi i wydajny komputer stacjonarny do przetwarzania,drogi komputer stacjonarny do biura,drogi laptop do biura,drogi laptop do gier,drogi laptop do przetwarzania,przecietny i cichy komputer stacjonarny do gier,przecietny i cichy komputer stacjonarny do przetwarzania,przecietny i wydajny komputer stacjonarny do gier,przecietny i wydajny komputer stacjonarny do przetwarzania,przecietny komputer stacjonarny do biura,przecietny laptop do biura,przecietny laptop do gier,przecietny laptop do przetwarzania,tani i cichy komputer stacjonarny do gier,tani i cichy komputer stacjonarny do przetwarzania,tani i wydajny komputer stacjonarny do gier,tani i wydajny komputer stacjonarny do przetwarzania,tani komputer stacjonarny do biura,tani laptop do biura,tani laptop do gier,tani laptop do przetwarzania
+drogi i cichy komputer stacjonarny do gier,23,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+drogi i cichy komputer stacjonarny do przetwarzania,0,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+drogi i wydajny komputer stacjonarny do gier,0,0,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+drogi i wydajny komputer stacjonarny do przetwarzania,0,0,0,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+drogi komputer stacjonarny do biura,0,0,0,0,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+drogi laptop do biura,0,0,0,0,0,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+drogi laptop do gier,0,0,0,0,0,0,47,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+drogi laptop do przetwarzania,0,0,0,0,0,0,0,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+przecietny i cichy komputer stacjonarny do gier,1,0,0,0,0,0,0,0,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+przecietny i cichy komputer stacjonarny do przetwarzania,0,0,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+przecietny i wydajny komputer stacjonarny do gier,0,0,0,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0,0,0,0,0,0,0
+przecietny i wydajny komputer stacjonarny do przetwarzania,0,0,0,0,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0,0,0,0,0,0
+przecietny komputer stacjonarny do biura,0,0,0,0,0,0,0,0,0,0,0,0,48,0,0,0,0,0,0,0,0,0,0,0
+przecietny laptop do biura,0,0,0,0,0,0,0,0,0,0,0,0,0,47,0,0,0,0,0,0,0,1,0,0
+przecietny laptop do gier,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0,0,0,0,0,0,0,0,0
+przecietny laptop do przetwarzania,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0,0,0,0,0,0,0,0
+tani i cichy komputer stacjonarny do gier,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0
+tani i cichy komputer stacjonarny do przetwarzania,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,0,0,0,0,0,0
+tani i wydajny komputer stacjonarny do gier,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,0,0,0,0,0
+tani i wydajny komputer stacjonarny do przetwarzania,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,0,0,0,0
+tani komputer stacjonarny do biura,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0,0,0
+tani laptop do biura,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0,0
+tani laptop do gier,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0
+tani laptop do przetwarzania,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48
