@@ -4,6 +4,8 @@
   "test_fold": 0,
   "shuffle": true,
   "random_state": 42,
+  "seed": 42,
+  "grouped": true,
   "test_size": 0.2,
   "group_by": [
     "zastosowanie",

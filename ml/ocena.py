@@ -23,23 +23,19 @@ from sklearn.dummy import DummyClassifier
 from sklearn.metrics import (accuracy_score, balanced_accuracy_score, classification_report,
                              confusion_matrix, f1_score)
 
-# =====================================================================================
-# UZUPEŁNIJ  (tylko ten blok)
-# =====================================================================================
-NAZWA_PROJEKTU = "kawa"                                        # ← nazwa Twojej dziedziny
-CECHY = ["temperatura", "pora_dnia", "dodatek", "kofeina_ok"]  # ← te same atrybuty wejściowe co w Z4 i Z5
-KOLUMNA_DECYZJI = "decyzja"                                    # ← kolumna z klasą (etykietą)
-KOLUMNA_ID = "sample_id"                                       # ← identyfikator przypadku (jak w podzial.json)
-KOLUMNA_CZYSTA = "decyzja_czysta"                              # ← czysta etykieta, jeśli dodawałeś/aś szum (brak kolumny = pomijane)
-
-OGRANICZENIA = [                                               # ← ograniczenia oceny; dopisz własne
+NAZWA_PROJEKTU = "konfigurator_komputera"
+CECHY = ["zastosowanie", "mobilnosc", "priorytet", "budzet"]
+KOLUMNA_DECYZJI = "konfiguracja"
+KOLUMNA_ID = "sample_id"
+KOLUMNA_CZYSTA = "decyzja_czysta"
+OGRANICZENIA = [
     "Ocena odtwarzania reguł, bez niezależnych etykiet eksperta",
+    "Dane są syntetyczne i nie odzwierciedlają rzeczywistych preferencji klientów.",
+    "Dane nie zawierają celowo wprowadzonego szumu.",
+    "Losowane wartości budżetu mogą wpływać na dokładność odwzorowania progów cenowych.",
 ]
-LICZBA_LOSOWAN = 1000                                          # bootstrap: minimum 1000
-ZIARNO = 42                                                    # ziarno losowania bootstrapu
-# =====================================================================================
-# Poniżej nic nie musisz zmieniać.
-# =====================================================================================
+LICZBA_LOSOWAN = 1000
+ZIARNO = 42
 
 KATALOG = Path(__file__).resolve().parent.parent
 ML = KATALOG / "ml"
